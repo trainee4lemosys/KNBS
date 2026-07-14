@@ -1,0 +1,89 @@
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# Python / Django
+# ==========================
+backend/venv/
+backend/.venv/
+backend/env/
+backend/__pycache__/
+backend/**/*.py[cod]
+backend/**/*.pyo
+backend/**/*.pyd
+backend/.Python
+
+# SQLite Database
+backend/db.sqlite3
+backend/db.sqlite3-journal
+
+# Django Logs
+backend/*.log
+backend/logs/
+
+# Django Static & Media
+backend/staticfiles/
+backend/media/
+
+# Python Build
+backend/build/
+backend/dist/
+backend/*.egg-info/
+
+# Environment Files
+backend/.env
+backend/.env.*
+
+# ==========================
+# Next.js
+# ==========================
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Environment Files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+frontend/.env.test.local
+
+# Cache
+frontend/.turbo/
+frontend/.cache/
+frontend/.eslintcache
+frontend/.parcel-cache/
+
+# TypeScript
+frontend/*.tsbuildinfo
+
+# Coverage
+frontend/coverage/
+
+# ==========================
+# General
+# ==========================
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Git
+.git/
